@@ -40,7 +40,7 @@
     inside 'Fuzzy_Text_Generation' folder. A same word-file os also provided. It is better to read the .pdf file first and then consequently relate with 
     the files Weight_Training.py and Text_Generation.py one after another. 
 
-# The text generation by the proposed-method (or its variations so far) has not been yet satisfaory. More efforts are needed and work is continuing.
+The text generation by the proposed-method (or its variations so far) has not been yet satisfaory. More efforts are needed and work is continuing.
 
 
 Yours Faithfully
