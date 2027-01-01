@@ -1,0 +1,2 @@
+tiktoken==0.13.0  # The version used by us. Lower or higher versions should also work.
+numpy==2.4.6     # The version used by us. Lower or higher versions should also work.
